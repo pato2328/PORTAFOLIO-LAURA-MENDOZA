@@ -1,0 +1,26 @@
+# Imágenes requeridas para el portafolio
+
+Para que el portafolio funcione completamente, necesitas agregar las siguientes imágenes en esta carpeta:
+
+## Imágenes principales:
+- perfil-profesional.jpg (400x400px) - Foto de perfil profesional de Laura Mendoza
+- proyecto-optimizacion-procesos.jpg (400x200px) - Imagen del proyecto de optimización de procesos
+- proyecto-equipo-trabajo.jpg (400x200px) - Imagen del proyecto de gestión de equipos
+- proyecto-gestion-recursos.jpg (400x200px) - Imagen del proyecto de gestión de recursos
+- proyecto-comunicacion-corporativa.jpg (400x200px) - Imagen del proyecto de comunicación corporativa
+
+## Recomendaciones:
+- Usa imágenes generadas por IA con estilo profesional
+- Mantén consistencia en el estilo visual
+- Las imágenes deben ser de alta calidad y optimizadas para web
+- Formato recomendado: JPG o WebP
+- Tamaño máximo: 500KB por imagen
+
+## Alternativa temporal:
+Puedes usar servicios como:
+- Unsplash.com para imágenes profesionales
+- Pexels.com para fotos gratuitas
+- Generated.photos para avatares AI
+- ThisPersonDoesNotExist.com para fotos de perfil
+
+El sitio web funcionará sin estas imágenes, pero se verán espacios vacíos donde deberían aparecer.
